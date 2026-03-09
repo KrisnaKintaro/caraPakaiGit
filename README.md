@@ -15,7 +15,8 @@ Personal Access Tokens -> Token ( classic ) -> Generate new token -> centang rep
 git clone <url-repo>
 cd <nama-folder-repo> / Buka folder hasil clone di vs code
 
-# 6. Bikin branch baru dan otomatis pindah ke branch tu
+# 6. Bikin branch baru dan otomatis pindah ke branch tu (cek dulu harus di main dulu)
+git checkout main
 git checkout -b namaBranch
 
 # 7. Lakukan perubahan ( entah perubahan di file yang sudah ada atau buat file baru )
